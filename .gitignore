@@ -1,2 +1,14 @@
-Задание 23/
-Задание 24/
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Задание 23/Mask_RCNN
+Задание 24/GoogleNews-vectors-negative300.bin.gz
+Задание 24/British_national.zip
+Задание 24/BN
+Задание 23/mask_rcnn_coco.h5
